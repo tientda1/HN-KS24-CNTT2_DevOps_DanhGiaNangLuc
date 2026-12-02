@@ -13,6 +13,9 @@ WORKDIR /app
 RUN addgroup -S shoplite && adduser -S shoplite -G shoplite
 COPY --from=build --chown=shoplite:shoplite /src/build/libs/shoplite.jar ./app.jar
 
+ARG APP_VERSION=dev
+ENV APP_VERSION=${APP_VERSION}
+
 USER shoplite
 EXPOSE 8080
 
