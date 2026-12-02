@@ -1,6 +1,6 @@
 # Bài làm DevOps – ShopLite
 
-Họ tên: Tống Đức Anh Tiến
+Họ tên:
 Mã sinh viên: (điền)
 Lớp: HN-KS24-CNTT2
 Repository: https://github.com/tientda1/HN-KS24-CNTT2_DevOps_DanhGiaNangLuc
